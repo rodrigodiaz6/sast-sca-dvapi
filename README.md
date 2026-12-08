@@ -10,7 +10,7 @@
 | `DVAPI_backup/` | **A0**: código original sin modificar | `DAS_SonarQube` |
 | `DVAPI/` | **A1**: primeros cambios (correcciones de "Hackea tu propia API insegura") | `Das_SonarQubeSec` |
 | `DVAPI_A2/` | **A2**: correcciones guiadas por SonarQube (modificada, separada de las anteriores) | `DAS_SonarQube_A2` |
-| `resultados/` | `sonarqube_issues.csv` (A0), `sonarqube_issuesSec.csv` (A1), `sonarqube_issuesA2.csv` (A2), JSON, `Das_SonarQube.pdf` (paneles), `contar_incidencias.py` | |
+| `resultados/` | `sonarqube_issues.csv` (A0), `sonarqube_issuesSec.csv` (A1), `sonarqube_issuesA2.csv` (A2), `contar_incidencias.py` | |
 
 ## Entorno
 SonarQube Community Build v26.11.0.134175 (Docker `sonarqube:latest`), SonarScanner para NPM `@sonar/scan` 5.1.0 (Java 21), Docker Engine 29.9.3, Docker Desktop 4.100.1 (Windows).
@@ -29,6 +29,3 @@ SonarQube Community Build v26.11.0.134175 (Docker `sonarqube:latest`), SonarScan
 
 ## Ejecutar A2
 `cd DVAPI_A2 && docker compose up --build` (si hay conflicto con el contenedor `mongodb`, ejecutar antes `docker compose down` en la carpeta anterior). Pruebas funcionales: ver Tabla 4 de la memoria.
-
----
-# Parte 2: SCA con Snyk Open Source
